@@ -1,0 +1,1188 @@
+
+
+/* CONFIGURAÇÕES GERAIS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(#063b5c, #04243e, #03152e);
+    color: #d4f4ff;
+}
+
+/* CABEÇALHO */
+
+header {
+    background-color: #03152e;
+    color: white;
+    padding: 25px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    font-size: 32px;
+}
+
+/* MENU DE NAVEGAÇÃO */
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: #43c6c9;
+}
+
+/* CONTEÚDO PRINCIPAL */
+
+main {
+    text-align: center;
+}
+
+main h2 {
+    font-size: 38px;
+    color: #43c6c9;
+    margin-bottom: 20px;
+}
+
+main p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/* PÁGINA INICIAL */
+
+.destaque {
+    min-height: 85vh;
+    background-image: linear-gradient(
+        rgba(0, 20, 40, 0.5),
+        rgba(0, 20, 40, 0.7)
+    ), url("img/oceano.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+.destaque p {
+    max-width: 600px;
+    margin-bottom: 30px;
+    color: white;
+}
+
+.botao {
+    background-color: #087e9b;
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+}
+
+.botao:hover {
+    background-color: #063b5c;
+}
+
+/* SEÇÃO DOS OCEANOS */
+
+.oceanos {
+    padding: 60px 20px;
+}
+
+.oceanos > p {
+    margin-bottom: 40px;
+}
+
+.cards-oceanos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.card {
+    width: 220px;
+    background-color: #092d47;
+    border: 1px solid #17435b;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.card h3 {
+    color: #43c6c9;
+    margin: 20px 10px 15px;
+}
+
+.card p {
+    font-size: 16px;
+    padding: 0 15px 25px;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 25px #087e9b;
+}
+
+/* SEÇÃO DOS ANIMAIS MARINHOS */
+
+.animais {
+    padding: 60px 20px;
+}
+
+/* BANNER DOS ANIMAIS */
+
+.banner-animais {
+    background-image: linear-gradient(
+        rgba(0, 30, 60, 0.3),
+        rgba(0, 20, 40, 0.8)
+    ), url("img/fundo-animais.jpg");
+
+    background-size: cover;
+    background-position: center;
+    padding: 90px 20px;
+    border-radius: 20px;
+    margin-bottom: 50px;
+}
+
+.banner-animais span {
+    color: #8de9ff;
+    font-size: 13px;
+    letter-spacing: 5px;
+}
+
+.banner-animais p {
+    color: white;
+}
+
+.linha-oceano {
+    width: 100px;
+    height: 4px;
+    background-color: #43c6c9;
+    border-radius: 10px;
+    margin: 20px auto;
+    box-shadow: 0 0 15px #43c6c9;
+}
+
+/* CATEGORIAS DOS ANIMAIS */
+
+.categoria {
+    font-size: 28px;
+    color: #43c6c9;
+    margin-top: 40px;
+    margin-bottom: 15px;
+}
+
+.descricao {
+    max-width: 600px;
+    margin: 0 auto 30px;
+}
+
+/* LISTA DE ANIMAIS */
+
+.cards-animais {
+    max-width: 1000px;
+    margin: auto;
+}
+
+.animal-item {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    text-align: left;
+    padding: 25px 0;
+    border-bottom: 1px solid #17435b;
+}
+
+.animal-item img {
+    width: 400px;
+    height: 270px;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+.info-animal span {
+    font-size: 12px;
+    color: #8ab9cc;
+    letter-spacing: 2px;
+}
+
+.info-animal h3 {
+    color: #43c6c9;
+    font-size: 34px;
+    margin: 10px 0;
+}
+
+.info-animal p {
+    margin-bottom: 20px;
+}
+
+.link-animal {
+    color: #43c6c9;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.link-animal:hover {
+    color: white;
+}
+/* RODAPÉ */
+
+footer {
+    background-color: #03152e;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* ADAPTAÇÃO PARA CELULAR */
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .animal-item {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .animal-item img {
+        width: 100%;
+    }
+
+    .destaque h2,
+    .banner-animais h2 {
+        font-size: 35px;
+    }
+}
+/* PÁGINAS INDIVIDUAIS DAS ESPÉCIES */
+
+.pagina-especie {
+    max-width: 1000px;
+    margin: auto;
+    padding: 60px 20px;
+}
+
+.nome-cientifico {
+    font-style: italic;
+    color: #8ab9cc;
+    margin-bottom: 30px;
+}
+
+.foto-especie {
+    width: 100%;
+    max-width: 900px;
+    height: auto;
+    display: block;
+    margin: 30px auto;
+    object-fit: contain;
+}
+
+.sobre-especie {
+    text-align: left;
+    margin: 40px 0;
+}
+
+.sobre-especie h3 {
+    color: #43c6c9;
+    font-size: 26px;
+    margin-bottom: 15px;
+}
+
+.sobre-especie p {
+    margin-bottom: 30px;
+}
+
+/* ECOSSISTEMAS MARINHOS */
+
+#ecossistemas {
+    padding: 60px 0 0;
+}
+
+.banner-ecossistema {
+    height: 500px;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin-bottom: 25px;
+    padding: 20px;
+}
+
+.banner-ecossistema h3 {
+    font-size: 45px;
+    color: white;
+    margin-bottom: 15px;
+}
+
+.banner-ecossistema p {
+    font-size: 20px;
+    color: white;
+    margin-bottom: 25px;
+}
+
+/* RECIFES DE CORAL */
+
+.recifes {
+    background-image:
+        linear-gradient(#00000066, #00000066),
+        url("img/recifes.jpg");
+}
+
+/* FLORESTAS DE ALGAS */
+
+.florestas {
+    background-image:
+        linear-gradient(#00000066, #00000066),
+        url("img/florestadealgas.jpg");
+}
+
+/* OCEANO PROFUNDO */
+
+.profundezas {
+    background-image:
+        linear-gradient(#00000066, #00000066),
+        url("img/oceanoprofundo.jpg");
+}
+
+/* PRADARIAS MARINHAS */
+
+.pradarias {
+    background-image:
+        linear-gradient(#00000066, #00000066),
+        url("img/pradarias.jpg");
+}
+
+/* PRESERVAÇÃO DOS OCEANOS */
+
+#preservacao {
+    padding: 20px 0 60px;
+} 
+
+
+.titulo-preservacao {
+    margin-top: 50px;
+    margin-bottom: 30px;
+}
+
+.problema-ambiental {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    padding: 30px 50px;
+    border-bottom: 1px solid #24516a;
+}
+
+.problema-ambiental img {
+    width: 40%;
+    height: 300px;
+    object-fit: cover;
+}
+
+.info-problema {
+    flex: 1;
+    text-align: left;
+}
+
+.info-problema span {
+    font-size: 12px;
+    letter-spacing: 2px;
+    color: #8ab9cc;
+}
+
+.info-problema h3 {
+    font-size: 32px;
+    color: #43c6c9;
+    margin: 15px 0;
+}
+
+.info-problema p {
+    margin-bottom: 20px;
+}
+
+.transicao-preservacao {
+    padding: 70px 30px;
+    text-align: center;
+}
+
+.transicao-preservacao span {
+    font-size: 12px;
+    letter-spacing: 3px;
+    color: #8ab9cc;
+}
+
+.transicao-preservacao h2 {
+    font-size: 38px;
+    color: #43c6c9;
+    margin: 20px 0;
+}
+
+.transicao-preservacao p {
+    max-width: 850px;
+    margin: 0 auto;
+    font-size: 19px;
+    line-height: 1.8;
+}
+
+/* ESPÉCIES AMEAÇADAS */
+
+.introducao-ameacadas {
+    padding: 80px 30px 40px;
+    text-align: center;
+}
+
+.introducao-ameacadas span {
+    font-size: 12px;
+    letter-spacing: 3px;
+    color: #8ab9cc;
+}
+
+.introducao-ameacadas h2 {
+    font-size: 42px;
+    color: #43c6c9;
+    margin: 20px 0;
+}
+
+.introducao-ameacadas p {
+    max-width: 850px;
+    margin: 0 auto;
+    font-size: 19px;
+    line-height: 1.8;
+}
+
+.cards-ameacadas {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    padding: 20px 50px 60px;
+}
+
+.card-ameacada {
+    flex: 1;
+    min-width: 260px;
+    max-width: 450px;
+    background-color: #092b43;
+    border: 1px solid #24516a;
+}
+
+.card-ameacada img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    display: block;
+}
+
+.info-ameacada {
+    padding: 25px;
+    text-align: left;
+}
+
+.info-ameacada span {
+    color: #e5a49a;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.info-ameacada h3 {
+    color: #43c6c9;
+    font-size: 26px;
+    margin: 15px 0 10px;
+}
+
+.info-ameacada p {
+    font-size: 17px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+/* CONSERVAÇÃO MARINHA */
+
+.banner-conservacao {
+    height: 500px;
+    background-image:
+        linear-gradient(#00000066, #00000066),
+        url("img/conservacao-marinha.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    padding: 30px;
+}
+
+.banner-conservacao h2 {
+    color: white;
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+.banner-conservacao p {
+    color: white;
+    font-size: 22px;
+}
+
+/* INICIATIVAS DE CONSERVAÇÃO */
+
+.iniciativas-conservacao {
+    padding: 70px 50px;
+    text-align: center;
+}
+
+.iniciativas-conservacao > p {
+    max-width: 800px;
+    margin: 0 auto 40px;
+}
+
+.cards-conservacao {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.card-conservacao {
+    background-color: #092b43;
+    border: 1px solid #24516a;
+    padding: 30px;
+    text-align: left;
+}
+
+.card-conservacao span {
+    color: #8ab9cc;
+    font-size: 35px;
+}
+
+.card-conservacao h3 {
+    color: #43c6c9;
+    font-size: 25px;
+    margin: 20px 0 15px;
+}
+
+.card-conservacao p {
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+@media (max-width: 900px) {
+    .cards-conservacao {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .cards-conservacao {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* COMO PODEMOS AJUDAR */
+
+.acoes-oceanos {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    padding: 30px 50px;
+}
+
+.acoes-oceanos img {
+    width: 45%;
+    height: 650px;
+    object-fit: cover;
+}
+
+.lista-acoes {
+    flex: 1;
+    text-align: left;
+}
+
+.lista-acoes h3 {
+    color: #43c6c9;
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.lista-acoes p {
+    font-size: 17px;
+    padding-bottom: 20px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #24516a;
+}
+
+.encerramento-preservacao {
+    padding: 80px 30px;
+    text-align: center;
+}
+
+.encerramento-preservacao h2 {
+    color: #43c6c9;
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+.encerramento-preservacao p {
+    color: #8ab9cc;
+    font-size: 22px;
+    letter-spacing: 3px;
+}
+
+@media (max-width: 768px) {
+    .acoes-oceanos {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .acoes-oceanos img {
+        width: 100%;
+        height: 350px;
+    }
+}
+
+/* CURIOSIDADES E DESCOBERTAS */
+
+#curiosidades {
+    padding: 20px 0 60px;
+}
+
+.titulo-curiosidade {
+    color: #43c6c9;
+    font-size: 32px;
+    margin: 40px 50px 25px;
+}
+
+.galeria-curiosidades {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    padding: 0 50px 40px;
+}
+
+.item-curiosidade img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+}
+
+.item-curiosidade h3 {
+    color: #43c6c9;
+    font-size: 23px;
+    margin: 20px 0 10px;
+}
+
+.item-curiosidade p {
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+@media (max-width: 1000px) {
+    .galeria-curiosidades {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .galeria-curiosidades {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* QUIZ INTERATIVO */
+
+#quiz {
+    padding: 20px 0 80px;
+}
+
+.quiz-container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 40px;
+    background-color: #092b43;
+    border: 1px solid #24516a;
+    text-align: left;
+}
+
+/* CONTADOR DE PERGUNTAS */
+
+#contador-perguntas {
+    color: #8ab9cc;
+    font-size: 15px;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+}
+
+/* PERGUNTA */
+
+#pergunta {
+    color: #d4f4ff;
+    font-size: 28px;
+    margin-bottom: 30px;
+}
+
+/* ALTERNATIVAS */
+
+#alternativas {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.alternativa {
+    width: 100%;
+    padding: 18px 20px;
+    background-color: #063b5c;
+    color: #d4f4ff;
+    border: 1px solid #24516a;
+    font-size: 18px;
+    text-align: left;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.alternativa:hover:not(:disabled) {
+    background-color: #14516e;
+}
+
+/* RESPOSTA CORRETA */
+
+.alternativa.correta {
+    background-color: #164c3c;
+    border-color: #65b891;
+    color: white;
+}
+
+/* RESPOSTA INCORRETA */
+
+.alternativa.incorreta {
+    background-color: #632e35;
+    border-color: #d67b7b;
+    color: white;
+}
+
+.alternativa:disabled {
+    cursor: default;
+}
+
+/* MENSAGEM DE RESPOSTA */
+
+#feedback {
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 20px;
+    min-height: 28px;
+}
+
+/* BOTÕES */
+
+#proxima-pergunta,
+#reiniciar-quiz {
+    width: 100%;
+    padding: 15px;
+    margin-top: 25px;
+    background-color: #43c6c9;
+    color: #03152e;
+    border: none;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#proxima-pergunta:hover:not(:disabled),
+#reiniciar-quiz:hover {
+    background-color: #8de0e2;
+}
+
+#proxima-pergunta:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* RESULTADO FINAL */
+
+#quiz-resultado {
+    text-align: center;
+    padding: 30px 0;
+}
+
+#quiz-resultado h3 {
+    color: #43c6c9;
+    font-size: 35px;
+    margin-bottom: 25px;
+}
+
+#pontuacao-final {
+    color: #d4f4ff;
+    font-size: 28px;
+    margin-bottom: 30px;
+}
+
+/* ADAPTAÇÃO PARA CELULARES */
+
+@media (max-width: 900px) {
+    .quiz-container {
+        margin: 0 20px;
+        padding: 25px;
+    }
+
+    #pergunta {
+        font-size: 23px;
+    }
+}
+
+/* DADOS SOBRE OS OCEANOS */
+
+.dados-oceanos {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    padding: 20px 50px 60px;
+}
+
+.dado-oceano {
+    text-align: center;
+    padding: 25px;
+    border-top: 2px solid #43c6c9;
+    background-color: #092b43;
+}
+
+.dado-oceano h3 {
+    font-size: 42px;
+    color: #43c6c9;
+    margin-bottom: 20px;
+}
+
+.dado-oceano p {
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+@media (max-width: 900px) {
+    .dados-oceanos {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+    .dados-oceanos {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ZONAS OCEÂNICAS */
+
+.zonas-oceanicas {
+    margin: 0 50px 60px;
+    text-align: left;
+}
+
+.zona {
+    padding: 45px 60px;
+    border-bottom: 1px solid #ffffff15;
+}
+
+.zona span {
+    color: #b5dce9;
+    font-size: 13px;
+    letter-spacing: 3px;
+}
+
+.zona h3 {
+    color: white;
+    font-size: 32px;
+    margin: 15px 0 20px;
+}
+
+.zona p {
+    color: #d4f4ff;
+    max-width: 850px;
+    margin-bottom: 12px;
+}
+
+/* CORES DAS PROFUNDEZAS */
+
+.epipelagica {
+    background-color: #176b94;
+}
+
+.mesopelagica {
+    background-color: #10476e;
+}
+
+.batipelagica {
+    background-color: #092c4c;
+}
+
+.abissopelagica {
+    background-color: #061a33;
+}
+
+.hadopelagica {
+    background-color: #020b18;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 700px) {
+
+    .zonas-oceanicas {
+        margin: 0 20px 40px;
+    }
+
+    .zona {
+        padding: 30px;
+    }
+
+    .zona h3 {
+        font-size: 25px;
+    }
+
+}
+
+/* INTRODUÇÃO À VIDA MARINHA */
+
+#vida-marinha {
+    padding: 20px 0 60px;
+}
+
+.cards-vida-marinha {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    padding: 0 50px;
+}
+
+.card-vida-marinha {
+    background-color: #092b43;
+    border-top: 2px solid #43c6c9;
+    padding: 35px;
+    text-align: center;
+}
+
+.card-vida-marinha h3 {
+    color: #43c6c9;
+    font-size: 26px;
+    margin-bottom: 20px;
+}
+
+.card-vida-marinha p {
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+/* CADEIA ALIMENTAR */
+
+.cadeia-alimentar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    padding: 20px 50px 60px;
+}
+
+.nivel-alimentar {
+    flex: 1;
+    min-width: 0;
+    text-align: center;
+}
+
+.nivel-alimentar img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.nivel-alimentar h3 {
+    color: #43c6c9;
+    font-size: 20px;
+    margin: 15px 0 10px;
+}
+
+.nivel-alimentar p {
+    color: #8ab9cc;
+    font-size: 14px;
+}
+
+.seta-cadeia {
+    color: #43c6c9;
+    font-size: 30px;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 900px) {
+
+    .cards-vida-marinha {
+        grid-template-columns: 1fr;
+        padding: 0 20px;
+    }
+
+    .cadeia-alimentar {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .nivel-alimentar {
+        width: 100%;
+        max-width: 400px;
+    }
+
+    .seta-cadeia {
+        transform: rotate(90deg);
+    }
+
+}
+
+/* RODAPÉ */
+
+.rodape {
+    background-color: #020b18;
+    border-top: 1px solid #24516a;
+    padding: 60px 50px 25px;
+}
+
+.conteudo-rodape {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 60px;
+    max-width: 1300px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+.coluna-rodape h2 {
+    color: #43c6c9;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.coluna-rodape h3 {
+    color: #d4f4ff;
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.coluna-rodape p {
+    color: #8ab9cc;
+    font-size: 16px;
+    line-height: 1.8;
+    max-width: 350px;
+}
+
+.coluna-rodape a {
+    display: block;
+    color: #8ab9cc;
+    text-decoration: none;
+    margin-bottom: 12px;
+    font-size: 16px;
+}
+
+.coluna-rodape a:hover {
+    color: #43c6c9;
+}
+
+.final-rodape {
+    text-align: center;
+    border-top: 1px solid #24516a;
+    margin-top: 40px;
+    padding-top: 30px;
+}
+
+.final-rodape h3 {
+    color: #43c6c9;
+    font-size: 22px;
+    font-style: italic;
+    margin-bottom: 20px;
+}
+
+.final-rodape p {
+    color: #8ab9cc;
+    font-size: 13px;
+}
+
+/* RESPONSIVIDADE DO RODAPÉ */
+
+@media (max-width: 700px) {
+
+    .conteudo-rodape {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .rodape {
+        padding: 40px 25px;
+    }
+
+}
+/* RESPONSIVIDADE DOS PROBLEMAS AMBIENTAIS E FENÔMENOS */
+
+@media (max-width: 768px) {
+
+    .problema-ambiental {
+        flex-direction: column;
+        gap: 20px;
+        padding: 30px 20px;
+    }
+
+    .problema-ambiental img {
+        width: 100%;
+        height: auto;
+    }
+
+    .info-problema {
+        width: 100%;
+        min-width: 0;
+        text-align: left;
+    }
+
+    .info-problema h3 {
+        font-size: 26px;
+        overflow-wrap: break-word;
+    }
+
+    .info-problema p {
+        font-size: 16px;
+    }
+
+}
