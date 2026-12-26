@@ -1186,3 +1186,19 @@ footer {
     }
 
 }
+/* BOTÃO DE AVALIAÇÃO */
+
+.botao-avaliacao {
+    display: inline-block;
+    background-color: #43c6c9;
+    color: #03152e;
+    padding: 15px 25px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-bottom: 30px;
+    transition: 0.3s;
+}
+
+.botao-avaliacao:hover {
+    background-color: #8de0e2;
+}
