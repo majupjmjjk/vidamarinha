@@ -359,7 +359,6 @@ footer {
     margin-bottom: 25px;
 }
 
-/* RECIFES DE CORAL */
 
 .recifes {
     background-image:
@@ -375,23 +374,17 @@ footer {
         url("img/florestadealgas.jpg");
 }
 
-/* OCEANO PROFUNDO */
-
 .profundezas {
     background-image:
         linear-gradient(#00000066, #00000066),
         url("img/oceanoprofundo.jpg");
 }
 
-/* PRADARIAS MARINHAS */
-
 .pradarias {
     background-image:
         linear-gradient(#00000066, #00000066),
         url("img/pradarias.jpg");
 }
-
-/* PRESERVAÇÃO DOS OCEANOS */
 
 #preservacao {
     padding: 20px 0 60px;
@@ -858,7 +851,7 @@ footer {
     margin-bottom: 30px;
 }
 
-/* ADAPTAÇÃO PARA CELULARES */
+/* ADAPTAÇÃO PARA CELULARES 2 */
 
 @media (max-width: 900px) {
     .quiz-container {
